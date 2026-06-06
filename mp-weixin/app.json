@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/record/record",
+    "pages/index/index",
+    "pages/settings/settings"
+  ],
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "COMMAND CENTER",
+    "navigationBarBackgroundColor": "#070a0a",
+    "backgroundColor": "#070a0a"
+  },
+  "usingComponents": {}
+}
